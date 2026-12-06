@@ -1,10 +1,18 @@
 function stringChop(str, size) {
   // your code here
+	if (str === null) {
+        return [];
+    }
+
+    let ans = [];
+
+    if (str === "") {
+        return ans;
+    }
 	let i=0;
 	let j=i+size;
-	let ans=[];
-	if(str===null ) return [];
-	if(str==="") return ans;
+	
+	
 	while (j<=str.length) {
 		ans.push(str.substring(i,j));
 		i=j;
