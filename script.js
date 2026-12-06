@@ -3,8 +3,8 @@ function stringChop(str, size) {
 	let i=0;
 	let j=i+size;
 	let ans=[];
-	if(str=="" || str==null) return ans;
-	while (j<=str.length {
+	if(str=="" || str===null) return ans;
+	while (j<=str.length) {
 		ans.push(str.substring(i,j));
 		i=j;
 		j=i+size;
